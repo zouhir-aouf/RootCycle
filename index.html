@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RootCycle | From plant waste to healthier soil</title>
+  <link rel="icon" href="img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,wght@0,600;0,700;1,600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#home"><img src="img/logo.svg" alt=""><span>Root<b>Cycle</b></span></a>
+    <button class="menu" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#impact">Impact</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="#network">Join Us →</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero glass">
+      <div>
+        <h1>Root<span>Cycle</span></h1>
+        <h2>From plant waste to <em>healthier soil.</em></h2>
+        <p>A sustainable solution that turns agricultural residues into valuable compost and connects local resources.</p>
+        <a class="btn" href="#about">Discover More →</a>
+      </div>
+      <div class="photo"><img src="img/seedling.jpg" alt="Young seedling growing in soil"></div>
+    </section>
+
+    <section id="about">
+      <h3 class="title">About RootCycle</h3>
+      <div class="two">
+        <div class="glass box"><img class="icon" src="img/icon-recycle.svg" alt=""><h4>The problem</h4><p>Plant waste is often thrown away, while soils need organic matter.</p></div>
+        <div class="glass box"><img class="icon" src="img/icon-sprout.svg" alt=""><h4>Our solution</h4><p>A website that guides waste producers and connects them with composters and farms.</p></div>
+      </div>
+    </section>
+
+    <section id="how">
+      <h3 class="title">How it works</h3>
+      <ol class="steps">
+        <li class="glass box"><h4>Check your waste</h4><p>Use the Waste Guide to see what can be composted.</p></li>
+        <li class="glass box"><h4>Estimate</h4><p>Enter the amount and get an estimate of the compost.</p></li>
+        <li class="glass box"><h4>Contact us</h4><p>Send a ready WhatsApp message to join the network.</p></li>
+        <li class="glass box"><h4>Close the cycle</h4><p>Composters turn residues into compost for farms and nurseries.</p></li>
+      </ol>
+    </section>
+
+    <section id="services">
+      <h3 class="title">Our services</h3>
+      <div class="cards">
+        <article class="glass">
+          <img class="icon" src="img/icon-book.svg" alt="">
+          <h4>Waste Guide</h4>
+          <p>Find out which agricultural waste can be composted.</p>
+          <button class="link" id="guideBtn" aria-expanded="false" aria-controls="guide">Learn More →</button>
+          <div id="guide" hidden>
+            <h5>✅ Suitable</h5>
+            <ul><li>Fruit and vegetable residues</li><li>Leaves</li><li>Straw</li><li>Shredded pruning waste</li><li>Olive pomace</li><li>Herbivore manure</li></ul>
+            <h5>❌ Not suitable</h5>
+            <ul><li>Plastic</li><li>Glass</li><li>Metal</li><li>Chemically treated wood</li><li>Diseased plants</li></ul>
+          </div>
+        </article>
+
+        <article class="glass">
+          <img class="icon" src="img/icon-calculator.svg" alt="">
+          <h4>Compost Calculator</h4>
+          <p>Estimate your compost output based on your waste.</p>
+          <form id="calc" novalidate>
+            <input id="amount" type="text" inputmode="decimal" placeholder="Enter amount (kg)" aria-label="Waste amount in kg">
+            <button class="btn">Calculate</button>
+          </form>
+          <p id="result" role="status"></p>
+          <div id="historyBox" hidden>
+            <h5>Recent estimates</h5>
+            <ul id="history"></ul>
+            <button class="link" id="clearBtn">Clear history</button>
+          </div>
+        </article>
+
+        <article class="glass" id="network">
+          <img class="icon" src="img/icon-recycle.svg" alt="">
+          <h4>Join the Network</h4>
+          <p>Are you a waste producer or a farmer?</p>
+          <div class="choices">
+            <a class="btn outline" data-role="producer" target="_blank" rel="noopener">I Produce Waste</a>
+            <a class="btn outline" data-role="farmer" target="_blank" rel="noopener">I Need Compost</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="who">
+      <h3 class="title">Who we serve</h3>
+      <div class="who">
+        <div class="glass box"><span>🫒</span><h4>Olive mills</h4><p>Waste producers</p></div>
+        <div class="glass box"><span>🥕</span><h4>Markets</h4><p>Waste producers</p></div>
+        <div class="glass box"><span>🚜</span><h4>Farms</h4><p>Compost users</p></div>
+        <div class="glass box"><span>🪴</span><h4>Nurseries</h4><p>Compost users</p></div>
+      </div>
+    </section>
+
+    <section id="impact">
+      <h3 class="title">Our impact</h3>
+      <div class="benefits glass">
+        <div><img class="icon" src="img/icon-recycle.svg" alt=""><h4>Reduce Waste</h4><p>Give new life to farm residues</p></div>
+        <div><img class="icon" src="img/icon-sprout.svg" alt=""><h4>Enrich Soil</h4><p>Boost agricultural productivity</p></div>
+        <div><img class="icon" src="img/icon-globe.svg" alt=""><h4>Go Green</h4><p>For a more sustainable Algeria</p></div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h3 class="title">Questions</h3>
+      <details class="glass"><summary>Is the calculator result exact?</summary><p>No. It is an estimate only: waste amount × 0.4.</p></details>
+      <details class="glass"><summary>Do I need an account?</summary><p>No. Your recent estimates are saved only in your browser.</p></details>
+      <details class="glass"><summary>Can I compost diseased plants?</summary><p>No. They are on the not suitable list.</p></details>
+    </section>
+
+    <section class="cta">
+      <h3>Ready to close the cycle?</h3>
+      <a class="btn light" href="#network">Join the Network →</a>
+    </section>
+
+    <section id="contact" class="glass center">
+      <h3 class="title">Contact</h3>
+      <div class="contacts">
+        <a id="mailLink"><img class="icon" src="img/icon-mail.svg" alt=""><span></span></a>
+        <a id="phoneLink"><b class="emoji">📞</b><span></span></a>
+        <div><b class="emoji">📍</b><span id="address"></span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <a class="brand" href="#home"><img src="img/logo.svg" alt=""><span>Root<b>Cycle</b></span></a>
+      <em>Together for a greener tomorrow.</em>
+      <a id="footMail" aria-label="Email"><img class="icon" src="img/icon-mail.svg" alt=""></a>
+    </div>
+    <img class="hills" src="img/hills.svg" alt="">
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
